@@ -1,0 +1,38 @@
+[
+    {
+        "user": "cho tôi biết nhiệm vụ của",
+        "bot": "Xin lỗi, bạn có thể cụ thể hơn về nhiệm vụ của ai hoặc lĩnh vực nào không?"
+    },
+    {
+        "user": "cho tôi biết nhiệm vụ của Viện Hàn lâm",
+        "bot": "Nhiệm vụ của Viện Hàn lâm Khoa học và Công nghệ Việt Nam bao gồm:\n\n1. Nghiên cứu cơ bản về khoa học tự nhiên và phát triển công nghệ.\n2. Cung cấp luận cứ khoa học cho quản lý khoa học, công nghệ và xây dựng chính sách.\n3. Đào tạo nhân lực khoa học, công nghệ có trình độ cao.\n4. Tham gia thẩm định trình độ công nghệ và xét duyệt luận chứng kinh tế - kỹ thuật các công trình trọng điểm.\n5. Quyết định các dự án đầu tư thuộc thẩm quyền theo quy định của pháp luật."
+    },
+    {
+        "user": "về chế độ thông tin báo cáo",
+        "bot": "Chế độ thông tin, báo cáo bao gồm:\n\n1. Tổ chức công tác thông tin, tuyên truyền về nhiệm vụ chính trị, chính sách, pháp luật của Nhà nước.\n2. Thực hiện chế độ báo cáo với Thủ tướng Chính phủ hoặc Bộ trưởng quản lý ngành theo quy định.\n3. Cung cấp thông tin về động đất, cảnh báo sóng thần với cơ quan có thẩm quyền."
+    },
+    {
+        "user": "tạm biệt",
+        "bot": "Tạm biệt! Chúc bạn một ngày tốt lành!"
+    },
+    {
+        "user": "tạm biệt",
+        "bot": "Xin chào và tạm biệt! Nếu bạn cần thêm thông tin, hãy quay lại nhé!"
+    },
+    {
+        "user": "tạm biệt",
+        "bot": "Xin chào và tạm biệt! Nếu bạn cần thêm thông tin, hãy quay lại nhé!"
+    },
+    {
+        "user": "tạm biệt",
+        "bot": "Tạm biệt, hẹn gặp lại!"
+    },
+    {
+        "user": "Hello",
+        "bot": "Xin chào! Bạn cần hỗ trợ thông tin gì?"
+    },
+    {
+        "user": "nhiệm vụ của",
+        "bot": "Xin lỗi, câu hỏi của bạn chưa rõ ràng. Bạn có thể cung cấp thêm thông tin hoặc hỏi lại cụ thể hơn được không?"
+    }
+]
